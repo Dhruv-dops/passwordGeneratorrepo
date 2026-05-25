@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    background: #EEAECA;
+    background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.contanier{
+   border: 2px solid rgb(146, 146, 146);
+   box-shadow: 2px 1px 7px rgb(123, 121, 121);
+   padding: 20px;
+   display: flex;
+   border-radius: 5px;
+   flex-direction: column;
+}
+h1{
+    font-size: 1.4rem;
+    margin-block: 9px;
+}
+.inputField{
+    padding: 10px;
+    width: 300px;
+    font-size: 1.4rem;
+    color: rgb(64, 63, 63);
+    margin-block: 8px;
+    border: none;
+    background-color: rgb(255, 255, 255);
+    text-overflow: ellipsis;
+}
+.inputdiv{
+   position: relative;
+}
+.inputdiv span{
+    position: absolute;
+    top: 15px;
+    right: 6px;
+    font-size: 2rem;
+    cursor: pointer;
+    z-index: 2;
+}
+.row1{
+    display: flex;
+    margin-block: 8px;
+}
+.row1 p, .row1 label{
+    flex-basis: 100%;
+}
+.row1 input[type='checkbox']{
+    width: 20px;
+    height: 20px;
+}
+.genBtn{
+    margin-block: 8px;
+    height: 40px;
+    font-size: 1.2rem;
+    font-weight: bolder;
+    outline: none;
+    border: none;
+    background-color: rgb(54, 80, 249);
+    cursor: pointer;
+}
+.genBtn:hover{
+    background-color: rgb(0, 34, 255);
+}

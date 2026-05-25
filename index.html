@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator By Dhruv</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+<body>
+    <div class="contanier">
+        <h1>Password Generator</h1>
+        <div class="inputdiv">
+           <input type="text" class="inputField" id="inputField" disabled>
+        <span class="material-symbols-outlined" id="icon1">
+        content_copy</span> 
+        </div>
+     
+        <input type="range" class="rangefield" id="rangefield" min="1" max="30" value="8">
+
+    <div class="row1">
+        <p>Password Length</p>
+        <span id="passLen"></span>
+    </div>
+
+    <div class="row1">
+        <label for="lowercase">Include Lowercase Letters (a-z)</label>
+         <input type="checkbox" name="lowercase" id="lowercase" checked>
+    </div>
+    <div class="row1">
+        <label for="uppercase">Include Uppercase Letters (A-Z)</label>
+         <input type="checkbox" name="uppercase" id="uppercase" checked>
+    </div>
+    <div class="row1">
+        <label for="numbers">Include Numbers (0-9)</label>
+         <input type="checkbox" name="numbers" id="numbers" checked>
+    </div>
+    <div class="row1">
+        <label for="symbols">Include Symbols (@,*)</label>
+         <input type="checkbox" name="symbols" id="symbols" checked>
+    </div>
+
+    <button class="genBtn" id="genBtn">Generate Password</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
